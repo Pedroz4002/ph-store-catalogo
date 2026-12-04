@@ -142,7 +142,7 @@ main:focus { outline: none; }
   gap: clamp(1.625rem, 5vw, 4rem);
 }
 
-h1, h2, h3 {
+h1, h2, h3, h4 {
   margin: 0;
   font-weight: 800;
 }
@@ -167,6 +167,12 @@ h1, h2 { letter-spacing: -.055em; }
   font-size: clamp(1.0625rem, 1.45vw, 1.25rem);
   line-height: 1.62;
   text-wrap: pretty;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .625rem;
 }
 
 .hero-visual {
@@ -230,6 +236,14 @@ h1, h2 { letter-spacing: -.055em; }
 
 .button-secondary:hover,
 .catalog-nav a:hover { background: #eaf2ff; }
+
+.hero .button-secondary {
+  border-color: #617a9c;
+  color: #e9f2ff;
+  background: transparent;
+}
+
+.hero .button-secondary:hover { background: #ffffff16; }
 
 .section { padding-block: clamp(2.875rem, 5.7vw, 4.75rem); }
 
@@ -376,6 +390,23 @@ h1, h2 { letter-spacing: -.055em; }
   background: #eef3fa;
 }
 
+.product-type {
+  display: grid;
+  grid-template-columns: minmax(0, .23fr) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  margin-top: clamp(1.5rem, 3vw, 2.5rem);
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--line);
+  scroll-margin-block-start: .875rem;
+}
+
+.product-type > h3 {
+  font-size: clamp(1.25rem, 2.2vw, 1.625rem);
+  letter-spacing: -.035em;
+  line-height: 1.2;
+}
+
 .product-grid {
   display: grid;
   align-items: stretch;
@@ -385,7 +416,10 @@ h1, h2 { letter-spacing: -.055em; }
 
 .packaging-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) minmax(0, .85fr); }
 
-.aluminum-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.aluminum-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-top: 0;
+}
 
 .product,
 .planned {
@@ -444,7 +478,8 @@ h1, h2 { letter-spacing: -.055em; }
   padding: .825rem .25rem .35rem;
 }
 
-.product h3 {
+.product h3,
+.product h4 {
   font-size: clamp(1rem, 2vw, 1.3rem);
   line-height: 1.25;
   letter-spacing: -.028em;
@@ -509,7 +544,7 @@ h1, h2 { letter-spacing: -.055em; }
 .site-footer nav { justify-content: flex-end; }
 
 @media (max-width: 58rem) {
-  .aluminum-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .product-type { grid-template-columns: 1fr; }
   .packaging-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .planned { grid-column: 1 / -1; }
 }

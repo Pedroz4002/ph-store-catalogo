@@ -7,7 +7,7 @@
   <meta name="theme-color" content="#0c1a2f">
   <title>Catálogo | PH Store</title>
   <link rel="icon" href="../assets/icone.png" type="image/png">
-  <link rel="stylesheet" href="../styles.css?v=2">
+  <link rel="stylesheet" href="../styles.css?v=3">
   <script src="../catalogo.js?v=3" defer></script>
 </head>
 <body id="inicio">
@@ -90,84 +90,103 @@
           <p>Cafeteiras, cuscuzeiras e formas de bolo da Destak Alumínio.</p>
         </div>
 
-        <div class="product-grid aluminum-grid">
-          <article class="product" id="cafeteira-reforcada">
-            <div class="product-photo">
-              <img src="../assets/cafeteira-reforcada.webp" alt="Cafeteira preta com cabo lateral reforçado" width="480" height="480" loading="lazy">
-            </div>
-            <div class="product-info">
-              <h3>Cafeteira 1 L com cabo reforçado</h3>
-              <p>Linha craqueada</p>
-              <a class="button button-secondary product-buy" data-mercado-livre="cafeteira-reforcada" target="_blank" rel="noopener noreferrer" aria-label="Ver Cafeteira 1 L com cabo reforçado no Mercado Livre" hidden>Ver no Mercado Livre</a>
-            </div>
-          </article>
+        <nav class="catalog-nav" aria-label="Tipos de produto de alumínio">
+          <a href="#cafeteiras">Cafeteiras</a>
+          <a href="#cuscuzeiras">Cuscuzeiras</a>
+          <a href="#formas-de-bolo">Formas de bolo</a>
+        </nav>
 
-          <article class="product" id="cafeteira-baquelite">
-            <div class="product-photo">
-              <img src="../assets/cafeteira-baquelite.webp" alt="Cafeteira preta com cabo de baquelite" width="480" height="480" loading="lazy">
-            </div>
-            <div class="product-info">
-              <h3>Cafeteira 1 L com cabo de baquelite</h3>
-              <p>Linha craqueada</p>
-              <a class="button button-secondary product-buy" data-mercado-livre="cafeteira-baquelite" target="_blank" rel="noopener noreferrer" aria-label="Ver Cafeteira 1 L com cabo de baquelite no Mercado Livre" hidden>Ver no Mercado Livre</a>
-            </div>
-          </article>
+        <section class="product-type" id="cafeteiras" aria-labelledby="cafeteiras-title">
+          <h3 id="cafeteiras-title">Cafeteiras</h3>
+          <div class="product-grid aluminum-grid">
+            <article class="product" id="cafeteira-reforcada">
+              <div class="product-photo">
+                <img src="../assets/cafeteira-reforcada.webp" alt="Cafeteira preta com cabo lateral reforçado" width="480" height="480" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>Cafeteira 1 L com cabo reforçado</h4>
+                <p>Linha craqueada</p>
+                <a class="button button-secondary product-buy" data-mercado-livre="cafeteira-reforcada" target="_blank" rel="noopener noreferrer" aria-label="Ver Cafeteira 1 L com cabo reforçado no Mercado Livre" hidden>Ver no Mercado Livre</a>
+              </div>
+            </article>
 
-          <article class="product" id="cuscuzeira-n16">
-            <div class="product-photo">
-              <img src="../assets/cuscuzeira-n16.webp" alt="Cuscuzeira preta nº 16 com tampa e alças" width="480" height="480" loading="lazy">
-            </div>
-            <div class="product-info">
-              <h3>Cuscuzeira nº 16</h3>
-              <p>Linha craqueada</p>
-              <a class="button button-secondary product-buy" data-mercado-livre="cuscuzeira-n16" target="_blank" rel="noopener noreferrer" aria-label="Ver Cuscuzeira nº 16 no Mercado Livre" hidden>Ver no Mercado Livre</a>
-            </div>
-          </article>
+            <article class="product" id="cafeteira-baquelite">
+              <div class="product-photo">
+                <img src="../assets/cafeteira-baquelite.webp" alt="Cafeteira preta com cabo de baquelite" width="480" height="480" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>Cafeteira 1 L com cabo de baquelite</h4>
+                <p>Linha craqueada</p>
+                <a class="button button-secondary product-buy" data-mercado-livre="cafeteira-baquelite" target="_blank" rel="noopener noreferrer" aria-label="Ver Cafeteira 1 L com cabo de baquelite no Mercado Livre" hidden>Ver no Mercado Livre</a>
+              </div>
+            </article>
+          </div>
+        </section>
 
-          <article class="product" id="cuscuzeira-n18">
-            <div class="product-photo">
-              <img src="../assets/cuscuzeira-n18.webp" alt="Cuscuzeira preta nº 18 com tampa e alças" width="480" height="480" loading="lazy">
-            </div>
-            <div class="product-info">
-              <h3>Cuscuzeira nº 18</h3>
-              <p>Linha craqueada</p>
-              <a class="button button-secondary product-buy" data-mercado-livre="cuscuzeira-n18" target="_blank" rel="noopener noreferrer" aria-label="Ver Cuscuzeira nº 18 no Mercado Livre" hidden>Ver no Mercado Livre</a>
-            </div>
-          </article>
+        <section class="product-type" id="cuscuzeiras" aria-labelledby="cuscuzeiras-title">
+          <h3 id="cuscuzeiras-title">Cuscuzeiras</h3>
+          <div class="product-grid aluminum-grid">
+            <article class="product" id="cuscuzeira-n16">
+              <div class="product-photo">
+                <img src="../assets/cuscuzeira-n16.webp" alt="Cuscuzeira preta nº 16 com tampa e alças" width="480" height="480" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>Cuscuzeira nº 16</h4>
+                <p>Linha craqueada</p>
+                <a class="button button-secondary product-buy" data-mercado-livre="cuscuzeira-n16" target="_blank" rel="noopener noreferrer" aria-label="Ver Cuscuzeira nº 16 no Mercado Livre" hidden>Ver no Mercado Livre</a>
+              </div>
+            </article>
 
-          <article class="product" id="cuscuzeira-express">
-            <div class="product-photo">
-              <img src="../assets/cuscuzeira-express.webp" alt="Cuscuzeira Express com as duas peças de alumínio" width="480" height="480" loading="lazy">
-            </div>
-            <div class="product-info">
-              <h3>Cuscuzeira Express</h3>
-              <p>Linha craqueada</p>
-              <a class="button button-secondary product-buy" data-mercado-livre="cuscuzeira-express" target="_blank" rel="noopener noreferrer" aria-label="Ver Cuscuzeira Express no Mercado Livre" hidden>Ver no Mercado Livre</a>
-            </div>
-          </article>
+            <article class="product" id="cuscuzeira-n18">
+              <div class="product-photo">
+                <img src="../assets/cuscuzeira-n18.webp" alt="Cuscuzeira preta nº 18 com tampa e alças" width="480" height="480" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>Cuscuzeira nº 18</h4>
+                <p>Linha craqueada</p>
+                <a class="button button-secondary product-buy" data-mercado-livre="cuscuzeira-n18" target="_blank" rel="noopener noreferrer" aria-label="Ver Cuscuzeira nº 18 no Mercado Livre" hidden>Ver no Mercado Livre</a>
+              </div>
+            </article>
 
-          <article class="product" id="forma-bolo-n18">
-            <div class="product-photo">
-              <img src="../assets/forma-bolo-n18.webp" alt="Forma de bolo redonda nº 18 com furo central" width="480" height="480" loading="lazy">
-            </div>
-            <div class="product-info">
-              <h3>Forma de bolo nº 18</h3>
-              <p>Alumínio polido</p>
-              <a class="button button-secondary product-buy" data-mercado-livre="forma-bolo-n18" target="_blank" rel="noopener noreferrer" aria-label="Ver Forma de bolo nº 18 no Mercado Livre" hidden>Ver no Mercado Livre</a>
-            </div>
-          </article>
+            <article class="product" id="cuscuzeira-express">
+              <div class="product-photo">
+                <img src="../assets/cuscuzeira-express.webp" alt="Cuscuzeira Express com as duas peças de alumínio" width="480" height="480" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>Cuscuzeira Express</h4>
+                <p>Linha craqueada</p>
+                <a class="button button-secondary product-buy" data-mercado-livre="cuscuzeira-express" target="_blank" rel="noopener noreferrer" aria-label="Ver Cuscuzeira Express no Mercado Livre" hidden>Ver no Mercado Livre</a>
+              </div>
+            </article>
+          </div>
+        </section>
 
-          <article class="product" id="forma-bolo-n22">
-            <div class="product-photo">
-              <img src="../assets/forma-bolo-n22.webp" alt="Forma de bolo redonda nº 22 com furo central" width="480" height="480" loading="lazy">
-            </div>
-            <div class="product-info">
-              <h3>Forma de bolo nº 22</h3>
-              <p>Alumínio polido</p>
-              <a class="button button-secondary product-buy" data-mercado-livre="forma-bolo-n22" target="_blank" rel="noopener noreferrer" aria-label="Ver Forma de bolo nº 22 no Mercado Livre" hidden>Ver no Mercado Livre</a>
-            </div>
-          </article>
-        </div>
+        <section class="product-type" id="formas-de-bolo" aria-labelledby="formas-de-bolo-title">
+          <h3 id="formas-de-bolo-title">Formas de bolo</h3>
+          <div class="product-grid aluminum-grid">
+            <article class="product" id="forma-bolo-n18">
+              <div class="product-photo">
+                <img src="../assets/forma-bolo-n18.webp" alt="Forma de bolo redonda nº 18 com furo central" width="480" height="480" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>Forma de bolo nº 18</h4>
+                <p>Alumínio polido</p>
+                <a class="button button-secondary product-buy" data-mercado-livre="forma-bolo-n18" target="_blank" rel="noopener noreferrer" aria-label="Ver Forma de bolo nº 18 no Mercado Livre" hidden>Ver no Mercado Livre</a>
+              </div>
+            </article>
+
+            <article class="product" id="forma-bolo-n22">
+              <div class="product-photo">
+                <img src="../assets/forma-bolo-n22.webp" alt="Forma de bolo redonda nº 22 com furo central" width="480" height="480" loading="lazy">
+              </div>
+              <div class="product-info">
+                <h4>Forma de bolo nº 22</h4>
+                <p>Alumínio polido</p>
+                <a class="button button-secondary product-buy" data-mercado-livre="forma-bolo-n22" target="_blank" rel="noopener noreferrer" aria-label="Ver Forma de bolo nº 22 no Mercado Livre" hidden>Ver no Mercado Livre</a>
+              </div>
+            </article>
+          </div>
+        </section>
       </div>
     </section>
   </main>
