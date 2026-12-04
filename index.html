@@ -3,23 +3,24 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Conheça o fitilho plástico comercial para amarrar pacotes e a fita adesiva para fechar caixas no catálogo da PH Store.">
+  <meta name="description" content="Conheça a PH Store e explore as linhas de embalagens e utensílios da Destak Alumínio.">
   <meta name="theme-color" content="#0c1a2f">
-  <title>PH Store | Fitas e fitilhos para embalagens</title>
+  <title>PH Store | Embalagens e utensílios de alumínio</title>
   <link rel="icon" href="./assets/icone.png" type="image/png">
-  <link rel="stylesheet" href="./styles.css">
-  <script src="./catalogo.js" defer></script>
+  <link rel="stylesheet" href="./styles.css?v=2">
 </head>
 <body id="inicio">
   <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
 
   <header class="site-header">
     <div class="container header-content">
-      <a class="brand" href="#inicio" aria-label="PH Store, início">
+      <a class="brand" href="./" aria-label="PH Store, início">
         <img src="./assets/ph-store.webp" alt="PH Store" width="520" height="139">
       </a>
-      <nav aria-label="Principal">
-        <a class="nav-link" href="#catalogo">Catálogo</a>
+      <nav class="site-nav" aria-label="Principal">
+        <a class="nav-link" href="./" aria-current="page">Início</a>
+        <a class="nav-link" href="./produtos/">Catálogo</a>
+        <a class="nav-link" href="#sobre">Sobre</a>
       </nav>
     </div>
   </header>
@@ -28,53 +29,53 @@
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-content">
         <div class="hero-copy">
-          <h1 id="hero-title">Fitas e fitilhos <span>para embalagens.</span></h1>
-          <p>Conheça o fitilho para amarrar pacotes e a fita adesiva para fechar caixas.</p>
-          <a class="button button-primary" href="#catalogo">Ver catálogo</a>
+          <h1 id="hero-title">Produtos que <em>servem.</em></h1>
+          <p>Embalagens para o seu negócio e utensílios de alumínio para a cozinha.</p>
+          <a class="button button-primary" href="./produtos/">Ver catálogo</a>
         </div>
 
-        <div class="hero-products" aria-hidden="true">
-          <img class="hero-fitilho" src="./assets/fitilho-comercial.webp" alt="" width="154" height="396">
-          <img class="hero-tape" src="./assets/fita-adesiva.webp" alt="" width="463" height="480">
+        <figure class="hero-visual">
+          <img src="./assets/abertura.webp" srcset="./assets/abertura-720.webp 720w, ./assets/abertura.webp 1440w" sizes="(max-width: 46rem) calc(100vw - 2rem), (max-width: 80rem) 51vw, 39rem" alt="Uma caixa de papelão, um rolo de fita adesiva e uma caçarola de alumínio" width="1440" height="960" fetchpriority="high">
+          <figcaption>Imagem ilustrativa.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="collections section" id="catalogo" aria-labelledby="collections-title">
+      <div class="container">
+        <h2 id="collections-title">Explore o catálogo</h2>
+
+        <div class="collection-grid">
+          <article class="collection">
+            <div class="collection-copy">
+              <h3><a href="./produtos/#embalagens">Embalagens</a></h3>
+              <p><a id="fita-adesiva" href="./produtos/#fita-adesiva">Fitas adesivas</a> para fechar caixas e <a id="fitilho-comercial" href="./produtos/#fitilho-comercial">fitilhos</a> para amarrar pacotes.</p>
+            </div>
+            <div class="collection-visual collection-packaging" aria-hidden="true">
+              <img class="mini-fitilho" src="./assets/fitilho-comercial.webp" alt="" width="154" height="396">
+              <img class="mini-tape" src="./assets/fita-adesiva.webp" alt="" width="463" height="480">
+            </div>
+          </article>
+
+          <article class="collection">
+            <div class="collection-copy">
+              <h3><a href="./produtos/#aluminio">Alumínio</a></h3>
+              <p>Caçarolas, cafeteiras, cuscuzeiras, leiteiras e formas da Destak Alumínio.</p>
+            </div>
+            <div class="collection-visual collection-aluminum" aria-hidden="true">
+              <img src="./assets/conj-cacarola-fazenda.webp" alt="" width="480" height="480">
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <section class="catalog" id="catalogo" aria-labelledby="catalog-title">
-      <div class="container">
-        <div class="section-heading">
-          <h2 id="catalog-title">Catálogo</h2>
-          <p>As medidas do fitilho são aproximadas e podem variar conforme o lote.</p>
-        </div>
-
-        <div class="product-grid">
-          <article class="product" id="fitilho-comercial" aria-labelledby="commercial-title">
-            <div class="product-photo">
-              <img src="./assets/fitilho-comercial.webp" alt="Rolo de fitilho preto em uma rede amarela" width="154" height="396" loading="lazy">
-            </div>
-            <div class="product-info">
-              <h3 id="commercial-title">Fitilho plástico comercial</h3>
-              <p>Rolo preto compacto para amarração manual de embalagens.</p>
-              <dl class="specs">
-                <div><dt>Peso</dt><dd>450 g</dd></div>
-                <div><dt>Largura</dt><dd>12 mm</dd></div>
-                <div><dt>Comprimento</dt><dd>130 a 150 m</dd></div>
-              </dl>
-              <a class="button button-secondary product-buy" data-mercado-livre="comercial" target="_blank" rel="noopener noreferrer" aria-label="Ver fitilho plástico comercial no Mercado Livre" hidden>Ver no Mercado Livre</a>
-            </div>
-          </article>
-
-          <article class="product" id="fita-adesiva" aria-labelledby="tape-title">
-            <div class="product-photo">
-              <img src="./assets/fita-adesiva.webp" alt="Rolo de fita adesiva com núcleo de papelão" width="463" height="480" loading="lazy">
-            </div>
-            <div class="product-info">
-              <h3 id="tape-title">Fita adesiva para embalagem</h3>
-              <p>Para fechar caixas e lacrar pacotes.</p>
-              <p class="product-note">Imagem ilustrativa.</p>
-              <a class="button button-secondary product-buy" data-mercado-livre="fita" target="_blank" rel="noopener noreferrer" aria-label="Ver fita adesiva para embalagem no Mercado Livre" hidden>Ver no Mercado Livre</a>
-            </div>
-          </article>
+    <section class="about section" id="sobre" aria-labelledby="about-title">
+      <div class="container about-content">
+        <h2 id="about-title">Sobre a PH Store</h2>
+        <div>
+          <p>A PH Store nasceu em 2025 com o propósito de servir. Reunimos produtos úteis para a casa, o negócio e a rotina.</p>
+          <p>Fé, dedicação e responsabilidade orientam a forma como escolhemos os produtos e atendemos as pessoas.</p>
         </div>
       </div>
     </section>
@@ -83,7 +84,10 @@
   <footer class="site-footer">
     <div class="container footer-content">
       <span>PH Store</span>
-      <a href="#inicio">Voltar ao início</a>
+      <nav aria-label="Rodapé">
+        <a href="./produtos/">Catálogo</a>
+        <a href="#inicio">Voltar ao início</a>
+      </nav>
     </div>
   </footer>
 </body>

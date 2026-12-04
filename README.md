@@ -1,13 +1,17 @@
 # PH Store
 
-Vitrine da PH Store com fitilho plástico comercial e fita adesiva para embalagem.
+Vitrine da PH Store com linhas de embalagens e utensílios de alumínio.
 
 ## Editar o catálogo
 
-- Os nomes, as descrições e as medidas do fitilho estão em `index.html`, na seção Catálogo.
-- As imagens e a marca estão na pasta `assets`. A imagem da fita adesiva é ilustrativa.
-- Para exibir o botão de compra, abra `catalogo.js` e cole o endereço completo de cada anúncio do Mercado Livre entre as aspas de `comercial` ou `fita`. Com o campo vazio, o botão do produto fica oculto.
+- Os produtos ficam em `produtos/index.html`. Cada item tem seu próprio bloco `article`; a seção "Itens em avaliação" pode ser atualizada quando houver modelos definidos.
+- As imagens e a marca estão na pasta `assets`. As imagens da abertura e da fita adesiva são ilustrativas.
+- Para exibir o botão de compra, abra `catalogo.js` e cole o endereço HTTPS do anúncio do Mercado Livre no campo do produto. O nome do campo é o mesmo que aparece em `data-mercado-livre` no HTML. Com o campo vazio, o botão fica oculto.
+
+## Editar a página inicial
+
+O texto de apresentação, as duas linhas e a seção "Sobre a PH Store" ficam em `index.html`.
 
 ## Abrir o site
 
-Abra `index.html` no navegador para conferir a página. Para hospedagem no GitHub Pages, use a raiz do branch que contém este site.
+O GitHub Pages publica a raiz do branch `main`. Para conferir uma cópia local, execute `python -m http.server` na pasta do projeto e abra o endereço informado no terminal.

@@ -3,10 +3,216 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="refresh" content="0;url=../#catalogo">
+  <meta name="description" content="Veja as fotos e os detalhes das embalagens e dos utensílios da Destak Alumínio no catálogo da PH Store.">
+  <meta name="theme-color" content="#0c1a2f">
   <title>Catálogo | PH Store</title>
+  <link rel="icon" href="../assets/icone.png" type="image/png">
+  <link rel="stylesheet" href="../styles.css?v=2">
+  <script src="../catalogo.js?v=2" defer></script>
 </head>
-<body>
-  <p><a href="../#catalogo">Abrir o catálogo da PH Store</a></p>
+<body id="inicio">
+  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-content">
+      <a class="brand" href="../" aria-label="PH Store, início">
+        <img src="../assets/ph-store.webp" alt="PH Store" width="520" height="139">
+      </a>
+      <nav class="site-nav" aria-label="Principal">
+        <a class="nav-link" href="../">Início</a>
+        <a class="nav-link" href="./" aria-current="page">Catálogo</a>
+        <a class="nav-link" href="../#sobre">Sobre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+    <section class="catalog-intro" aria-labelledby="catalog-title">
+      <div class="container">
+        <h1 id="catalog-title">Catálogo</h1>
+        <nav class="catalog-nav" aria-label="Linhas do catálogo">
+          <a href="#embalagens">Embalagens</a>
+          <a href="#aluminio">Alumínio</a>
+        </nav>
+      </div>
+    </section>
+
+    <section class="catalog-section section" id="embalagens" aria-labelledby="packaging-title">
+      <div class="container">
+        <h2 id="packaging-title">Embalagens</h2>
+
+        <div class="product-grid packaging-grid">
+          <article class="product" id="fitilho-comercial">
+            <div class="product-photo packaging-photo">
+              <img src="../assets/fitilho-comercial.webp" alt="Rolo de fitilho preto em uma rede amarela" width="154" height="396">
+            </div>
+            <div class="product-info">
+              <h3>Fitilho plástico comercial</h3>
+              <p>Para amarrar pacotes e embalagens à mão.</p>
+              <dl class="specs">
+                <div><dt>Peso</dt><dd>450 g</dd></div>
+                <div><dt>Largura</dt><dd>12 mm</dd></div>
+                <div><dt>Comprimento</dt><dd>130 a 150 m</dd></div>
+              </dl>
+              <p class="product-note">Medidas aproximadas por rolo.</p>
+              <a class="button button-secondary product-buy" data-mercado-livre="comercial" target="_blank" rel="noopener noreferrer" aria-label="Ver fitilho plástico comercial no Mercado Livre" hidden>Ver no Mercado Livre</a>
+            </div>
+          </article>
+
+          <article class="product" id="fita-adesiva">
+            <div class="product-photo packaging-photo">
+              <img src="../assets/fita-adesiva.webp" alt="Rolo de fita adesiva com núcleo de papelão" width="463" height="480">
+            </div>
+            <div class="product-info">
+              <h3>Fita adesiva para embalagem</h3>
+              <p>Para fechar caixas e lacrar pacotes.</p>
+              <p class="product-note">Imagem ilustrativa.</p>
+              <a class="button button-secondary product-buy" data-mercado-livre="fita" target="_blank" rel="noopener noreferrer" aria-label="Ver fita adesiva para embalagem no Mercado Livre" hidden>Ver no Mercado Livre</a>
+            </div>
+          </article>
+
+          <aside class="planned" aria-labelledby="planned-title">
+            <h3 id="planned-title">Itens em avaliação</h3>
+            <ul>
+              <li>Caixas de papelão</li>
+              <li>Plástico-bolha</li>
+              <li>Filme stretch</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog-section catalog-aluminum section" id="aluminio" aria-labelledby="aluminum-title">
+      <div class="container">
+        <div class="section-heading">
+          <h2 id="aluminum-title">Alumínio</h2>
+          <p>Peças da Destak Alumínio que já faziam parte do nosso catálogo.</p>
+        </div>
+
+        <div class="product-grid aluminum-grid">
+          <article class="product" id="cafeteira-reforcada">
+            <div class="product-photo">
+              <img src="../assets/cafeteira-reforcada.webp" alt="Cafeteira preta com cabo lateral reforçado" width="480" height="480" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Cafeteira 1 L com cabo reforçado</h3>
+              <p>Linha craqueada</p>
+              <a class="button button-secondary product-buy" data-mercado-livre="cafeteira-reforcada" target="_blank" rel="noopener noreferrer" aria-label="Ver Cafeteira 1 L com cabo reforçado no Mercado Livre" hidden>Ver no Mercado Livre</a>
+            </div>
+          </article>
+
+          <article class="product" id="cafeteira-baquelite">
+            <div class="product-photo">
+              <img src="../assets/cafeteira-baquelite.webp" alt="Cafeteira preta com cabo de baquelite" width="480" height="480" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Cafeteira 1 L com cabo de baquelite</h3>
+              <p>Linha craqueada</p>
+              <a class="button button-secondary product-buy" data-mercado-livre="cafeteira-baquelite" target="_blank" rel="noopener noreferrer" aria-label="Ver Cafeteira 1 L com cabo de baquelite no Mercado Livre" hidden>Ver no Mercado Livre</a>
+            </div>
+          </article>
+
+          <article class="product" id="conj-cacarola-fazenda">
+            <div class="product-photo">
+              <img src="../assets/conj-cacarola-fazenda.webp" alt="Cinco caçarolas pretas Fazenda empilhadas" width="480" height="480" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Conjunto Caçarola Fazenda</h3>
+              <p>Modelos nº 16 a 24 · Linha craqueada</p>
+              <a class="button button-secondary product-buy" data-mercado-livre="conj-cacarola-fazenda" target="_blank" rel="noopener noreferrer" aria-label="Ver Conjunto Caçarola Fazenda no Mercado Livre" hidden>Ver no Mercado Livre</a>
+            </div>
+          </article>
+
+          <article class="product" id="conj-cacarola-reta">
+            <div class="product-photo">
+              <img src="../assets/conj-cacarola-reta.webp" alt="Cinco caçarolas pretas retas empilhadas" width="480" height="480" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Conjunto Caçarola Reta</h3>
+              <p>Modelos nº 14 a 22 · Linha craqueada</p>
+              <a class="button button-secondary product-buy" data-mercado-livre="conj-cacarola-reta" target="_blank" rel="noopener noreferrer" aria-label="Ver Conjunto Caçarola Reta no Mercado Livre" hidden>Ver no Mercado Livre</a>
+            </div>
+          </article>
+
+          <article class="product" id="cuscuzeira-n16">
+            <div class="product-photo">
+              <img src="../assets/cuscuzeira-n16.webp" alt="Cuscuzeira preta nº 16 com tampa e alças" width="480" height="480" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Cuscuzeira nº 16</h3>
+              <p>Linha craqueada</p>
+              <a class="button button-secondary product-buy" data-mercado-livre="cuscuzeira-n16" target="_blank" rel="noopener noreferrer" aria-label="Ver Cuscuzeira nº 16 no Mercado Livre" hidden>Ver no Mercado Livre</a>
+            </div>
+          </article>
+
+          <article class="product" id="cuscuzeira-n18">
+            <div class="product-photo">
+              <img src="../assets/cuscuzeira-n18.webp" alt="Cuscuzeira preta nº 18 com tampa e alças" width="480" height="480" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Cuscuzeira nº 18</h3>
+              <p>Linha craqueada</p>
+              <a class="button button-secondary product-buy" data-mercado-livre="cuscuzeira-n18" target="_blank" rel="noopener noreferrer" aria-label="Ver Cuscuzeira nº 18 no Mercado Livre" hidden>Ver no Mercado Livre</a>
+            </div>
+          </article>
+
+          <article class="product" id="cuscuzeira-express">
+            <div class="product-photo">
+              <img src="../assets/cuscuzeira-express.webp" alt="Cuscuzeira Express com as duas peças de alumínio" width="480" height="480" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Cuscuzeira Express</h3>
+              <p>Linha craqueada</p>
+              <a class="button button-secondary product-buy" data-mercado-livre="cuscuzeira-express" target="_blank" rel="noopener noreferrer" aria-label="Ver Cuscuzeira Express no Mercado Livre" hidden>Ver no Mercado Livre</a>
+            </div>
+          </article>
+
+          <article class="product" id="conj-leiteira">
+            <div class="product-photo">
+              <img src="../assets/conj-leiteira.webp" alt="Três leiteiras pretas empilhadas" width="480" height="480" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Conjunto Leiteira</h3>
+              <p>Modelos nº 12 a 16 · Linha craqueada</p>
+              <a class="button button-secondary product-buy" data-mercado-livre="conj-leiteira" target="_blank" rel="noopener noreferrer" aria-label="Ver Conjunto Leiteira no Mercado Livre" hidden>Ver no Mercado Livre</a>
+            </div>
+          </article>
+
+          <article class="product" id="forma-bolo-n18">
+            <div class="product-photo">
+              <img src="../assets/forma-bolo-n18.webp" alt="Forma de bolo redonda nº 18 com furo central" width="480" height="480" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Forma de bolo nº 18</h3>
+              <p>Alumínio polido</p>
+              <a class="button button-secondary product-buy" data-mercado-livre="forma-bolo-n18" target="_blank" rel="noopener noreferrer" aria-label="Ver Forma de bolo nº 18 no Mercado Livre" hidden>Ver no Mercado Livre</a>
+            </div>
+          </article>
+
+          <article class="product" id="forma-bolo-n22">
+            <div class="product-photo">
+              <img src="../assets/forma-bolo-n22.webp" alt="Forma de bolo redonda nº 22 com furo central" width="480" height="480" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Forma de bolo nº 22</h3>
+              <p>Alumínio polido</p>
+              <a class="button button-secondary product-buy" data-mercado-livre="forma-bolo-n22" target="_blank" rel="noopener noreferrer" aria-label="Ver Forma de bolo nº 22 no Mercado Livre" hidden>Ver no Mercado Livre</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <span>PH Store</span>
+      <nav aria-label="Rodapé">
+        <a href="../">Página inicial</a>
+        <a href="#inicio">Voltar ao início</a>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>

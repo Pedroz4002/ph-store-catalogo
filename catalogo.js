@@ -3,6 +3,16 @@
   const linksDoMercadoLivre = {
     comercial: "",
     fita: "",
+    "cafeteira-reforcada": "",
+    "cafeteira-baquelite": "",
+    "conj-cacarola-fazenda": "",
+    "conj-cacarola-reta": "",
+    "cuscuzeira-n16": "",
+    "cuscuzeira-n18": "",
+    "cuscuzeira-express": "",
+    "conj-leiteira": "",
+    "forma-bolo-n18": "",
+    "forma-bolo-n22": "",
   };
 
   function linkDoMercadoLivre(valor) {
