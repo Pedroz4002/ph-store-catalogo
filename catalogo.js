@@ -10,6 +10,18 @@
     "cuscuzeira-express": "",
     "forma-bolo-n18": "",
     "forma-bolo-n22": "",
+    "polyutil-bacia-4l": "",
+    "polyutil-bacia-8l": "",
+    "polyutil-balde-7l": "",
+    "polyutil-balde-12-5l": "",
+    "polyutil-prato-fundo-500ml": "",
+    "polyutil-cumbuca-720ml": "",
+    "polyutil-cumbuca-1470ml": "",
+    "polyutil-caneca-320ml": "",
+    "polyutil-escorredor-com-cabo": "",
+    "polyutil-pote-500ml": "",
+    "polyutil-jarra-coador-1-5l": "",
+    "polyutil-jarra-hermetica-2l": "",
   };
 
   function linkDoMercadoLivre(valor) {
