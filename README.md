@@ -1,6 +1,6 @@
-# PH Store
+# PH Variedades
 
-Vitrine da PH Store com linhas de embalagens e utensílios de alumínio.
+Vitrine da PH Variedades com linhas de embalagens e utensílios de alumínio.
 
 ## Editar o catálogo
 
@@ -10,7 +10,7 @@ Vitrine da PH Store com linhas de embalagens e utensílios de alumínio.
 
 ## Editar a página inicial
 
-O texto de apresentação, as duas linhas e a seção "Sobre a PH Store" ficam em `index.html`.
+O texto de apresentação, as duas linhas e a seção "Sobre a PH Variedades" ficam em `index.html`.
 
 ## Abrir o site
 

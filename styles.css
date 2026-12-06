@@ -89,7 +89,7 @@ main:focus { outline: none; }
 }
 
 .brand img {
-  width: clamp(6.25rem, 12vw, 9.125rem);
+  width: clamp(9rem, 16vw, 12.5rem);
   height: auto;
 }
 
@@ -552,6 +552,7 @@ h1, h2 { letter-spacing: -.055em; }
 @media (max-width: 46rem) {
   .container { width: calc(100% - 2rem); }
   .header-content { min-height: 4rem; }
+  .brand img { width: clamp(7rem, 32vw, 10rem); }
   .site-nav { gap: .125rem; }
   .nav-link { padding-inline: .5rem; }
   .hero-content, .collection-grid, .about-content { grid-template-columns: 1fr; }
@@ -573,6 +574,12 @@ h1, h2 { letter-spacing: -.055em; }
   .footer-content { gap: .375rem; }
   .site-footer nav { gap: .125rem; }
   .site-footer a { padding-inline: .375rem; }
+}
+
+@media (max-width: 24rem) {
+  .header-content { gap: .375rem; }
+  .site-nav { gap: .0625rem; }
+  .nav-link { padding-inline: .25rem; }
 }
 
 @media (prefers-reduced-motion: reduce) {
