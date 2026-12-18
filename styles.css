@@ -270,10 +270,7 @@ select{font:inherit;border:1px solid #ffffff32;border-radius:9px;background:#131
 .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
 .card{border-radius:18px}
 .card .shot,.detail .shot{height:clamp(214px,18vw,268px)}
-.card .shot:has(.cookware),.detail .shot:has(.cookware){background:radial-gradient(ellipse at 52% 40%,#fff,#e9e6de)}
-.card .shot:has(.cookware)>span{color:#716953}
-.card .shot:has(.cookware):before,.detail .shot:has(.cookware):before{display:none}
-.card .shot .cookware,.detail .shot .cookware{width:72%;height:74%;max-height:196px;filter:drop-shadow(1px 10px 7px #22160020)}
+.card .shot .cookware,.detail .shot .cookware{width:72%;height:74%;max-height:196px}
 .card .shot .fitilho-photo{height:76%}
 .card .shot .tape{height:63%}
 .shot>span{top:14px;left:18px;font-size:13px}
@@ -288,6 +285,7 @@ select{font:inherit;border:1px solid #ffffff32;border-radius:9px;background:#131
 #detail .info{padding:25px}
 #detail h2{font-size:27px;line-height:1.18}
 .detail .shot{height:213px}
+.detail .shot:before{width:min(46%,192px)}
 .detail .shot .fitilho-photo{height:163px}
 .detail .shot .tape{height:142px}
 #detail .label{font-size:11px}
@@ -372,6 +370,7 @@ select{font:inherit;border:1px solid #ffffff32;border-radius:9px;background:#131
  .card .info>p{margin-top:7px}
  .card .link{padding-top:15px}
  .detail .shot{height:175px}
+ .detail .shot:before{width:min(52%,157px)}
  .detail .shot .fitilho-photo{height:133px}
  .detail .shot .tape{height:121px}
  .cart-item .counter button{width:34px}
