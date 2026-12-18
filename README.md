@@ -1,17 +1,21 @@
-# PH Variedades
+# Sublime Variedades
 
-Vitrine da PH Variedades com fita adesiva para embalagem e fitilho plástico comercial.
+Site estático com fita adesiva por rolo e fitilho preto por quilo.
 
-## Editar o catálogo
+## Conteúdo
 
-- Os produtos ficam em `produtos/index.html`. Cada produto tem seu próprio bloco `article`.
-- As imagens e a marca estão na pasta `assets`. A imagem da fita adesiva é ilustrativa.
-- Para exibir o botão de compra, abra `catalogo.js` e cole o endereço HTTPS do anúncio do Mercado Livre no campo do produto. O nome do campo é o mesmo que aparece em `data-mercado-livre` no HTML. Com o campo vazio, o botão fica oculto.
+- A página inicial fica em `index.html`.
+- As fichas e os campos da lista ficam em `produtos/index.html`.
+- O arquivo `catalogo.pdf` é a versão para compartilhar e imprimir.
+- `assets/marca.svg` é a assinatura horizontal. `assets/icone.svg` é o monograma.
+- `styles.css` contém os estilos e o recorte da foto do fitilho. A imagem da fita é ilustrativa.
 
-## Editar a página inicial
+## Preços e links
 
-O texto de apresentação, os atalhos para os produtos e a seção "Sobre a PH Variedades" ficam em `index.html`.
+Ao alterar preços, atualize as duas páginas, a conta em centavos em `catalogo.js` e o catálogo em PDF. O ajuste do fitilho é por grama com incremento estimado de 450 g. O valor final depende da pesagem.
 
-## Abrir o site
+Para exibir um botão do Mercado Livre, insira em `linksDoMercadoLivre` o endereço HTTPS oficial do anúncio correspondente. Os botões sem endereço permanecem ocultos. A lista de compras é calculada no navegador. A pessoa escolhe onde compartilhar o texto.
 
-O GitHub Pages publica a raiz do branch `main`. Para conferir uma cópia local, execute `python -m http.server` na pasta do projeto e abra o endereço informado no terminal.
+## Site local
+
+Dentro desta pasta execute `py -3.10 -m http.server 38310 --bind 127.0.0.1` e abra http://127.0.0.1:38310. Só publique o conteúdo deste projeto estático. Mantenha os registros comerciais privados fora deste repositório.
