@@ -1,118 +1,100 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#080808">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#070707">
 <title>Catálogo de embalagens | Sublime Variedades</title>
-<meta name="description" content="Conheça a fita adesiva por rolo e o fitilho preto por quilo da Sublime Variedades. Consulte os preços e monte sua lista.">
+<meta name="description" content="Fita adesiva por rolo e fitilho preto por quilo. Confira medidas e preços, monte sua lista e baixe o catálogo da Sublime Variedades.">
 <link rel="icon" type="image/svg+xml" href="../assets/icone.svg">
-<link rel="stylesheet" href="../styles.css?v=sv1">
-<script defer src="../catalogo.js?v=sv1">
-</script>
+<link rel="preload" href="../assets/sora.ttf" as="font" type="font/ttf" crossorigin>
+
+<link rel="stylesheet" href="../styles.css?v=sv2">
+<script defer src="../catalogo.js?v=sv2"></script>
 </head>
 <body id="inicio">
-<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<a class="skip" href="#main">Pular para o conteúdo</a>
 <header>
-<div class="wrap top">
-<a href="../" class="brand" aria-label="Sublime Variedades, início">
-<img width="510" height="108" src="../assets/marca.svg" alt="Sublime Variedades">
-</a>
-<nav aria-label="Navegação">
-<a href="../" >Início</a>
-<a href="../produtos/" aria-current="page">Catálogo</a>
-<a class="sobre" href="../#sobre">Sobre</a>
-</nav>
-<a href="../catalogo.pdf" class="pdf" download>
-<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M12 3v12m-5-5 5 5 5-5M4 16v5h16v-5"/>
-</svg>
-<span>Baixar </span>PDF</a>
-</div>
+ <div class="wrap head">
+   <a href="../" class="brand" aria-label="Página inicial da Sublime Variedades"><img src="../assets/marca.svg" alt="Sublime Variedades" width="510" height="108"></a>
+   <nav id="nav" aria-label="Principal">
+     <a  href="../">Início</a>
+     <a aria-current="page" href="../produtos/">Catálogo</a>
+     <a href="../#sobre">Nossa história</a>
+     <a href="#duvidas">Dúvidas</a>
+   </nav>
+   <div class="head-actions"><button class="button bag" data-open><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l1 13H3L4 8ZM9 10V6a3 3 0 1 1 6 0v4"/></svg> Minha lista <span data-count hidden></span></button><button class="menu" aria-label="Menu" aria-controls="nav" aria-expanded="false"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h18M3 16h18"/></svg><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+ </div>
+ <div class="progress"></div>
 </header>
-<main id="conteudo">
-<section class="wrap products" id="embalagens">
-<p class="eyebrow tag">Embalagens</p>
-<h1>Catálogo</h1>
-<p class="intro">Escolha as quantidades para calcular o valor e copiar sua lista.</p>
-<div class="tiles">
-<article id="fita-adesiva">
-<div class="photo">
-<img class="tape" alt="Rolo de fita adesiva transparente" src="../assets/fita-adesiva.webp">
-</div>
-<div class="detail">
-<p class="eyebrow">Para fechar caixas</p>
-<h2>Fita adesiva</h2>
-<p>Para fechar caixas de papelão e lacrar encomendas.</p>
-<p class="note">Imagem ilustrativa.</p>
-<span class="price">R$ 12,00 <small>/ rolo</small>
-</span>
-<a class="more" data-mercado-livre="fita" target="_blank" rel="noopener noreferrer" hidden>Ver no Mercado Livre <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M4 12h16m-7-7 7 7-7 7"/>
-</svg>
-</a>
-<div class="step">
-<label for="qty01">Rolos de fita</label>
-<div class="counter">
-<button aria-label="Reduzir Rolos de fita" data-n="-1">−</button>
-<input id="qty01" type="number" inputmode="numeric" min="0" max="9999" step="1" data-step="1" value="0" required>
-<button data-n="1" aria-label="Aumentar Rolos de fita">+</button>
-</div>
-</div>
-</div>
-</article>
-<article id="fitilho-comercial">
-<div class="photo">
-<img class="fitilho-photo" alt="Fitilho plástico preto com rede amarela" src="../assets/fitilho-comercial.jpg">
-</div>
-<div class="detail">
-<p class="eyebrow">Para amarrar volumes</p>
-<h2>Fitilho preto</h2>
-<p>Fitilho plástico comercial para amarrar pacotes e agrupar volumes.</p>
-<p class="specs">450 g &nbsp; / &nbsp; 12 mm &nbsp; / &nbsp; 130 a 150 m</p>
-<p class="note">Medidas aproximadas por rolo.</p>
-<span class="price">R$ 17,00 <small>/ kg</small>
-</span>
-<a class="more" data-mercado-livre="comercial" target="_blank" rel="noopener noreferrer" hidden>Ver no Mercado Livre <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M4 12h16m-7-7 7 7-7 7"/>
-</svg>
-</a>
-<div class="step">
-<label for="qty02">Peso em gramas</label>
-<div class="counter">
-<button aria-label="Reduzir Peso em gramas" data-n="-1">−</button>
-<input id="qty02" type="number" inputmode="numeric" min="0" max="999999" step="1" data-step="450" value="0" required>
-<button data-n="1" aria-label="Aumentar Peso em gramas">+</button>
-</div>
-</div>
-</div>
-</article>
-</div>
-<div class="summary">
-<div>
-<p>Total estimado</p>
-<strong id="total" aria-live="polite">R$ 0,00</strong>
-</div>
-<div class="actions">
-<button class="text" id="reset">Limpar</button>
-<button class="button" id="copy" disabled>Copiar lista <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<path d="M8 8h12v13H8zM4 16H3V3h12v1"/>
-</svg>
-</button>
-</div>
-</div>
-<p class="note" id="status" role="status">
-</p>
-<p class="fine">Cada toque em + no fitilho soma cerca de 450 g. Você pode digitar o peso em gramas. O valor final depende do peso real, da disponibilidade e da entrega. Copiar a lista não reserva produtos.</p>
+<main id="main">
+<section id="embalagens" class="wrap catalogue">
+ <div class="row cap"><div><p class="label">Sublime Variedades</p><h1>Catálogo<span>.</span></h1></div>
+ <a href="../catalogo.pdf?v=2" download="Sublime-Variedades.pdf" class="button line"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m5-5-5 5-5-5M4 16v4h16v-4"/></svg> Baixar PDF</a></div>
+ <div class="row filter"><div class="tabs" aria-label="Filtrar por uso"><button aria-pressed="true" data-filter="">Todos</button><button aria-pressed="false" data-filter="fita">Fechamento</button><button aria-pressed="false" data-filter="comercial">Amarração</button></div>
+ <label class="search"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 0 1 15 0ZM16 16l5 5"/></svg><input type="search" id="busca" placeholder="Buscar produto" aria-label="Buscar produto"></label></div>
+ <p id="none" hidden>Nenhum resultado. <button class="link" id="restore">Ver todos os produtos</button></p>
+ <div class="grid"><article class="card" id="fita-adesiva" data-item="fita">
+  <button class="shot" data-detail="fita" aria-label="Ampliar e ver detalhes de Fita adesiva"><span aria-hidden="true">01</span><img class="tape" src="../assets/fita-adesiva.webp" alt="Rolo de fita adesiva transparente" width="463" height="480" ><b><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></b></button>
+  <div class="info"><div class="row cardline"><span class="label">Fechamento</span><h2>Fita adesiva</h2><strong class="price">R$ 13,00 <small>por rolo</small></strong></div><p>Para lacrar encomendas e fechar caixas de papelão.</p>
+  <small>Imagem ilustrativa.</small>
+  <div class="row"><button class="link" data-detail="fita">Detalhes <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></button></div>
+  <a class="link" data-mercado-livre="fita" hidden target="_blank" rel="noopener noreferrer">Ver no Mercado Livre <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <div class="adjust"><label for="qty01">Rolos</label>
+  <div class="counter" data-key="fita">
+    <button data-change="-1" aria-label="Diminuir quantidade de Fita adesiva"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button>
+    <input type="number" id="qty01" min="0" max="9999" step="1" value="0" inputmode="numeric" required>
+    <button data-change="1" aria-label="Aumentar quantidade de Fita adesiva"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></button>
+  </div></div></div>
+ </article><article class="card" id="fitilho-comercial" data-item="comercial">
+  <button class="shot" data-detail="comercial" aria-label="Ampliar e ver detalhes de Fitilho preto"><span aria-hidden="true">02</span><img class="fitilho-photo" src="../assets/fitilho-comercial.jpg" alt="Fitilho plástico preto em rede amarela" width="190" height="414" ><b><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></b></button>
+  <div class="info"><div class="row cardline"><span class="label">Amarração</span><h2>Fitilho preto</h2><strong class="price">R$ 18,00 <small>por kg</small></strong></div><p>Para amarrar pacotes e agrupar volumes à mão.</p>
+  <dl class="facts"><div><dt>Peso</dt><dd>450 g</dd></div><div><dt>Largura</dt><dd>12 mm</dd></div><div><dt>Comprimento</dt><dd>130 a 150 m</dd></div></dl><small>Medidas aproximadas. Valor final por peso.</small>
+  <div class="row"><button class="link" data-detail="comercial">Detalhes <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></button></div>
+  <a class="link" data-mercado-livre="comercial" hidden target="_blank" rel="noopener noreferrer">Ver no Mercado Livre <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 19 19 5M6 5h13v13"/></svg></a>
+  <div class="adjust"><label for="qty02">Gramas</label>
+  <div class="counter" data-key="comercial">
+    <button data-change="-1" aria-label="Diminuir quantidade de Fitilho preto"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button>
+    <input type="number" id="qty02" min="0" max="999999" step="1" value="0" inputmode="numeric" required>
+    <button data-change="1" aria-label="Aumentar quantidade de Fitilho preto"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></button>
+  </div></div></div>
+ </article></div>
+ <div class="checkout"><div><p>Total estimado</p><strong data-total aria-live="polite"></strong></div>
+ <div class="actions"><button class="reset" data-clear>Limpar</button><button class="button bag" data-open><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h16l1 13H3L4 8ZM9 10V6a3 3 0 1 1 6 0v4"/></svg> Minha lista <span data-count hidden></span></button></div></div>
+ <p class="note" id="help">O botão + soma um rolo de fita ou cerca de 450 g de fitilho. Você também pode digitar o peso em gramas. Confirme o valor final e a entrega com a loja.</p>
 </section>
-</main>
-<footer>
-<div class="wrap">
-<a href="../" class="brand" aria-label="Sublime Variedades, início">
-<img width="510" height="108" src="../assets/marca.svg" alt="Sublime Variedades">
-</a>
-<a href="#inicio">Voltar ao topo ↑</a>
-</div>
-</footer>
-</body>
-</html>
+<dialog class="detail" id="modal-fita" aria-labelledby="title-fita">
+ <button type="button" class="circle" aria-label="Fechar detalhes" data-close><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+ <div class="shot"><img class="tape" src="../assets/fita-adesiva.webp" alt="Rolo de fita adesiva transparente" width="463" height="480" loading="lazy"></div><div class="info"><p class="label">Fechamento</p><h2 id="title-fita">Fita adesiva</h2>
+ <p>Para lacrar encomendas e fechar caixas de papelão. Escolha quantos rolos precisa para os seus envios. A venda é por unidade.</p><small>Imagem ilustrativa.</small>
+ <strong class="price">R$ 13,00 <small>por rolo</small></strong><button class="button gold" data-quick="fita"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg> Adicionar 1 rolo</button></div></dialog><dialog class="detail" id="modal-comercial" aria-labelledby="title-comercial">
+ <button type="button" class="circle" aria-label="Fechar detalhes" data-close><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+ <div class="shot"><img class="fitilho-photo" src="../assets/fitilho-comercial.jpg" alt="Fitilho plástico preto em rede amarela" width="190" height="414" loading="lazy"></div><div class="info"><p class="label">Amarração</p><h2 id="title-comercial">Fitilho preto</h2>
+ <p>Para amarrar pacotes e agrupar volumes à mão. Fitilho plástico comercial vendido por peso. Cada rolo tem cerca de 450 g, 12 mm de largura e 130 a 150 m de comprimento.</p><small>Medidas aproximadas. Valor final por peso.</small>
+ <strong class="price">R$ 18,00 <small>por kg</small></strong><button class="button gold" data-quick="comercial"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg> Adicionar 450 g</button></div></dialog><section class="wrap block faq" id="duvidas">
+ <div data-appear><p class="label">Antes de comprar</p><h2>Dúvidas frequentes<span>.</span></h2></div>
+ <div data-appear><details><summary>Como calculo o preço do fitilho? <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>O quilo custa R$ 18,00. Um rolo de aproximadamente 450 g fica em torno de R$ 8,10. O valor final acompanha o peso real do rolo.</p></details><details><summary>Posso pedir só uma fita? <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sim. A fita adesiva é vendida por rolo, a R$ 13,00 cada. Na lista, escolha a quantidade de rolos que precisa.</p></details><details><summary>Como envio o pedido? <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Abra Minha lista, confira as quantidades e toque em Copiar lista. Cole a mensagem na conversa com a loja para combinar o pedido. O site não faz cobranças nem reservas.</p></details><details><summary>Posso ver o catálogo sem internet? <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></summary><p>Sim. <a href="../catalogo.pdf?v=2" download>Baixe o catálogo em PDF</a> no seu celular ou computador para consultar depois.</p></details></div>
+</section></main>
+<footer><div class="wrap row"><a href="../" class="brand" aria-label="Página inicial da Sublime Variedades"><img src="../assets/marca.svg" alt="Sublime Variedades" width="510" height="108"></a><a href="../produtos/">Catálogo</a><a class="back" href="#inicio">Voltar ao topo <svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V4m-7 7 7-7 7 7"/></svg></a></div></footer>
+<dialog aria-labelledby="cart-title" id="cart">
+ <div class="row"><h2 id="cart-title">Minha lista</h2><button type="button" class="circle" aria-label="Fechar lista" data-close><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m6 6 12 12M6 18 18 6"/></svg></button></div>
+ <p class="muted">Ajuste as quantidades para estimar o valor do pedido.</p>
+ <div class="cart-item"><div class="thumb"><img class="tape" src="../assets/fita-adesiva.webp" alt="Rolo de fita adesiva transparente" width="463" height="480" loading="lazy"></div><div class="grow"><div class="row"><h3>Fita adesiva</h3><b data-sub="fita"></b></div><strong class="price">R$ 13,00 <small>por rolo</small></strong><div class="adjust"><label for="panel01">Rolos</label>
+  <div class="counter" data-key="fita">
+    <button data-change="-1" aria-label="Diminuir quantidade de Fita adesiva"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button>
+    <input type="number" id="panel01" min="0" max="9999" step="1" value="0" inputmode="numeric" required>
+    <button data-change="1" aria-label="Aumentar quantidade de Fita adesiva"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></button>
+  </div></div></div></div><div class="cart-item"><div class="thumb"><img class="fitilho-photo" src="../assets/fitilho-comercial.jpg" alt="Fitilho plástico preto em rede amarela" width="190" height="414" loading="lazy"></div><div class="grow"><div class="row"><h3>Fitilho preto</h3><b data-sub="comercial"></b></div><strong class="price">R$ 18,00 <small>por kg</small></strong><div class="adjust"><label for="panel02">Gramas</label>
+  <div class="counter" data-key="comercial">
+    <button data-change="-1" aria-label="Diminuir quantidade de Fitilho preto"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg></button>
+    <input type="number" id="panel02" min="0" max="999999" step="1" value="0" inputmode="numeric" required>
+    <button data-change="1" aria-label="Aumentar quantidade de Fitilho preto"><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg></button>
+  </div></div></div></div>
+ <p class="note">Cada toque em + no fitilho acrescenta cerca de 450 g. Se preferir, digite o peso em gramas.</p>
+ <div class="row total"><span>Total estimado</span><strong data-total></strong></div>
+ <p class="note">Confirme o peso do fitilho, a disponibilidade e a entrega com a loja. Copie a lista e envie na conversa com a loja.</p>
+ <button class="button gold" data-copy><svg class="ico" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 8h11v13H9zM4 16V3h11"/></svg> Copiar lista</button>
+ <button class="reset" data-clear>Limpar lista</button>
+ <p class="response" role="status"></p>
+</dialog>
+</body></html>

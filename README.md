@@ -1,21 +1,23 @@
 # Sublime Variedades
 
-Site estático com fita adesiva por rolo e fitilho preto por quilo.
+Vitrine e catálogo de fita adesiva por rolo e fitilho preto por quilo. O site funciona no GitHub Pages sem servidor de pagamentos.
 
-## Conteúdo
+## Páginas e arquivos
 
-- A página inicial fica em `index.html`.
-- As fichas e os campos da lista ficam em `produtos/index.html`.
-- O arquivo `catalogo.pdf` é a versão para compartilhar e imprimir.
-- `assets/marca.svg` é a assinatura horizontal. `assets/icone.svg` é o monograma.
-- `styles.css` contém os estilos e o recorte da foto do fitilho. A imagem da fita é ilustrativa.
+- `index.html` contém a vitrine, o destaque de produtos, a história e as dúvidas frequentes.
+- `produtos/index.html` contém a busca, os filtros e os detalhes de cada item.
+- `catalogo.pdf` é a versão de uma página para encaminhar ou imprimir. O QR Code leva ao catálogo online.
+- `styles.css` define a apresentação e respeita a preferência de redução de movimento.
+- `assets/` reúne a marca, as fontes e as imagens. A fita e o cenário de caixas são ilustrativos.
 
-## Preços e links
+## Manutenção
 
-Ao alterar preços, atualize as duas páginas, a conta em centavos em `catalogo.js` e o catálogo em PDF. O ajuste do fitilho é por grama com incremento estimado de 450 g. O valor final depende da pesagem.
+Ao mudar um preço, atualize as duas páginas, os valores em centavos no início da lista de produtos de `catalogo.js` e o PDF. Confira também o valor do exemplo com 450 g. Para atualizar a cópia em cache, incremente as versões dos links para os arquivos modificados.
 
-Para exibir um botão do Mercado Livre, insira em `linksDoMercadoLivre` o endereço HTTPS oficial do anúncio correspondente. Os botões sem endereço permanecem ocultos. A lista de compras é calculada no navegador. A pessoa escolhe onde compartilhar o texto.
+O fitilho é calculado em gramas. O botão de soma acrescenta cerca de 450 g por rolo. O valor final depende da pesagem. A lista permanece na sessão da aba e o cliente pode copiar o resumo para enviar à loja. O site não envia pedidos automaticamente.
 
-## Site local
+Para exibir o botão do Mercado Livre, adicione em `linksDoMercadoLivre` o endereço HTTPS oficial do anúncio correspondente. Botões sem endereço ficam ocultos.
 
-Dentro desta pasta execute `py -3.10 -m http.server 38310 --bind 127.0.0.1` e abra http://127.0.0.1:38310. Só publique o conteúdo deste projeto estático. Mantenha os registros comerciais privados fora deste repositório.
+## Teste local
+
+Nesta pasta, execute `py -3.10 -m http.server 38310 --bind 127.0.0.1` e abra http://127.0.0.1:38310. Mantenha os registros comerciais privados fora deste repositório.
